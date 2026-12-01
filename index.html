@@ -1,0 +1,436 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>aturaja.kit — Katalog Template Keuangan & Produktivitas</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <div class="container nav-wrap">
+        <a href="#" class="brand">aturaja<span>.kit</span></a>
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menuToggle"
+          aria-label="Buka Menu"
+          aria-expanded="false"
+        >
+          &#9776;
+        </button>
+        <nav class="nav-links" id="navLinks">
+          <a href="#katalog">Katalog Produk</a>
+          <a href="#preview">Tampilan File</a>
+          <a href="#testimoni">Testimoni</a>
+          <a href="#kontak">Kontak</a>
+          <a href="#katalog" class="nav-cta">Lihat Produk</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="container">
+      <!-- 1. HERO BANNER -->
+      <section class="hero-wrapper">
+        <div class="hero-banner">
+          <span class="badge"
+            >Produk Digital Siap Pakai &bull; Unduh Otomatis 24 Jam</span
+          >
+          <h1>
+            Template Digital Praktis untuk Mengatur Keuangan &amp; Tugas Harian
+          </h1>
+          <p>
+            Kumpulan file siap pakai berbasis Google Sheets, Excel, dan Notion
+            yang dirancang ringan tanpa rumus rumit. Sekali unduh, langsung siap
+            dipakai di laptop maupun HP.
+          </p>
+          <div class="hero-actions">
+            <a href="#katalog" class="btn-hero-primary"
+              >Pilih Produk di Katalog</a
+            >
+            <a href="#kontak" class="btn-hero-secondary"
+              >Tanya via WhatsApp / IG</a
+            >
+          </div>
+        </div>
+      </section>
+
+      <!-- 2. KATALOG PRODUK -->
+      <section id="katalog">
+        <h2 class="section-title">Katalog Produk Tersedia</h2>
+        <p class="section-subtitle">
+          Gunakan filter kategori di bawah untuk menemukan template yang sesuai
+          kebutuhanmu.
+        </p>
+
+        <div class="filter-bar">
+          <button type="button" class="filter-btn active" data-filter="all">
+            Semua Produk (3)
+          </button>
+          <button type="button" class="filter-btn" data-filter="keuangan">
+            Keuangan &amp; Usaha
+          </button>
+          <button type="button" class="filter-btn" data-filter="produktivitas">
+            Kuliah &amp; Produktivitas
+          </button>
+        </div>
+
+        <div class="catalog-grid">
+          <!-- Produk 1: Tema Emerald -->
+          <div class="product-card card-emerald" data-category="keuangan">
+            <div>
+              <span class="product-tag">Google Sheets &amp; Excel (.XLSX)</span>
+              <h3>Template Arus Kas &amp; Budgeting Pribadi</h3>
+              <p class="product-desc">
+                Bantu lacak ke mana perginya uang bulanan agar tidak boncos di
+                akhir bulan.
+              </p>
+              <ul>
+                <li>Catat pemasukan &amp; pengeluaran harian per kategori.</li>
+                <li>
+                  Ringkasan sisa saldo &amp; persentase tabungan otomatis.
+                </li>
+                <li>Grafik visual pengeluaran bulanan siap baca.</li>
+              </ul>
+            </div>
+            <div class="product-footer">
+              <span class="price">Rp10.000</span>
+              <a
+                href="https://lynk.id/aturaja.kit/arus-kas"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-buy"
+                >Beli Produk</a
+              >
+            </div>
+          </div>
+
+          <!-- Produk 2: Tema Amber -->
+          <div class="product-card card-amber" data-category="keuangan">
+            <div>
+              <span class="product-tag">Google Sheets &amp; Excel (.XLSX)</span>
+              <h3>Template Pembukuan Usaha &amp; Jualan</h3>
+              <p class="product-desc">
+                Cocok untuk mahasiswa yang sedang merintis usaha kecil, PO
+                makanan, atau jastip.
+              </p>
+              <ul>
+                <li>
+                  Tabel pencatatan modal awal, harga beli, dan harga jual.
+                </li>
+                <li>
+                  Rekap transaksi harian &amp; status pembayaran (Lunas/DP).
+                </li>
+                <li>Perhitungan otomatis omzet dan keuntungan bersih.</li>
+              </ul>
+            </div>
+            <div class="product-footer">
+              <span class="price">Rp10.000</span>
+              <a
+                href="https://lynk.id/aturaja.kit/pembukuan-usaha"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-buy"
+                >Beli Produk</a
+              >
+            </div>
+          </div>
+
+          <!-- Produk 3: Tema Indigo -->
+          <div class="product-card card-indigo" data-category="produktivitas">
+            <div>
+              <span class="product-tag">Google Sheets &amp; Notion</span>
+              <h3>Student Task &amp; Deadline Tracker</h3>
+              <p class="product-desc">
+                Pusat kendali jadwal kuliah dan daftar tugas agar tidak ada
+                deadline yang terlewat.
+              </p>
+              <ul>
+                <li>
+                  Indikator warna otomatis untuk tugas yang mendekati tenggat.
+                </li>
+                <li>Filter tugas per mata kuliah &amp; status pengerjaan.</li>
+                <li>Dilengkapi tabel simulasi target IPK semester.</li>
+              </ul>
+            </div>
+            <div class="product-footer">
+              <span class="price">Rp8.000</span>
+              <a
+                href="https://lynk.id/aturaja.kit/task-tracker"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn-buy"
+                >Beli Produk</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3. PREVIEW PRODUK -->
+      <section id="preview" class="section-tinted">
+        <h2 class="section-title">Cuplikan Tampilan Dalam File</h2>
+        <p class="section-subtitle">
+          Klik pada gambar untuk memperbesar tampilan antarmuka sebelum membeli.
+        </p>
+
+        <div class="preview-grid">
+          <div
+            class="preview-card"
+            role="button"
+            tabindex="0"
+            data-img="images/preview-arus-kas.png"
+            data-caption="Template Arus Kas: Ringkasan pemasukan, pengeluaran, dan grafik kategori otomatis."
+          >
+            <img
+              src="images/preview-arus-kas.png"
+              alt="Preview Template Arus Kas"
+            />
+            <p>
+              <strong>Template Arus Kas:</strong> Ringkasan pemasukan,
+              pengeluaran, dan grafik kategori otomatis.
+            </p>
+            <span class="zoom-hint">&#128269; Klik untuk perbesar</span>
+          </div>
+
+          <div
+            class="preview-card"
+            role="button"
+            tabindex="0"
+            data-img="https://placehold.co/800x500/fef3c7/92400e?text=Preview+Detail+Pembukuan+Usaha"
+            data-caption="Pembukuan Usaha: Rekap modal, transaksi harian, dan laporan laba bersih otomatis."
+          >
+            <img
+              src="https://placehold.co/550x340/fef3c7/92400e?text=Preview+Pembukuan+Usaha"
+              alt="Preview Pembukuan Usaha"
+            />
+            <p>
+              <strong>Pembukuan Usaha:</strong> Rekap modal, transaksi harian,
+              dan laporan laba bersih.
+            </p>
+            <span class="zoom-hint">&#128269; Klik untuk perbesar</span>
+          </div>
+
+          <div
+            class="preview-card"
+            role="button"
+            tabindex="0"
+            data-img="https://placehold.co/800x500/e0e7ff/3730a3?text=Preview+Detail+Student+Task+Tracker"
+            data-caption="Student Task Tracker: Jadwal tugas berindikator warna tenggat dan simulasi IPK."
+          >
+            <img
+              src="https://placehold.co/550x340/e0e7ff/3730a3?text=Preview+Student+Task+Tracker"
+              alt="Preview Student Task Tracker"
+            />
+            <p>
+              <strong>Student Task Tracker:</strong> Jadwal tugas berindikator
+              warna dan simulasi target IPK.
+            </p>
+            <span class="zoom-hint">&#128269; Klik untuk perbesar</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- 4. TESTIMONI -->
+      <section id="testimoni">
+        <h2 class="section-title">Testimoni Pengguna Awal</h2>
+        <p class="section-subtitle">
+          Ulasan jujur dari rekan mahasiswa yang telah mencoba file produk kami.
+        </p>
+
+        <div class="testi-grid">
+          <div class="testi-card testi-emerald">
+            <span class="testi-product">Produk: Template Arus Kas Pribadi</span>
+            <p class="testi-quote">
+              "Tampilannya simpel banget dan nggak bikin pusing. Tinggal input
+              jajan harian lewat HP di Google Sheets, langsung kelihatan sisa
+              jatah uang bulan ini."
+            </p>
+            <div class="testi-author">Aulia R.</div>
+            <div class="testi-role">Mahasiswa Anak Kos</div>
+          </div>
+
+          <div class="testi-card testi-amber">
+            <span class="testi-product">Produk: Template Pembukuan Usaha</span>
+            <p class="testi-quote">
+              "Kepakai banget buat nyatet jualan PO tugas kewirausahaan
+              kelompokku. Tinggal masukin modal sama jumlah laku, laba bersihnya
+              langsung ketemu tanpa hitung manual."
+            </p>
+            <div class="testi-author">Bagas W.</div>
+            <div class="testi-role">Mahasiswa Semester 5</div>
+          </div>
+
+          <div class="testi-card testi-indigo">
+            <span class="testi-product">Produk: Student Task Tracker</span>
+            <p class="testi-quote">
+              "Suka sama fitur warna otomatisnya kalau deadline tugas tinggal 2
+              hari. Bikin jadwal mingguan jauh lebih kebaca dibanding cuma
+              dicatat di notes biasa."
+            </p>
+            <div class="testi-author">Salsa M.</div>
+            <div class="testi-role">Mahasiswa Semester 3</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. ALUR PEMBELIAN & FAQ -->
+      <section id="cara-beli">
+        <h2 class="section-title">Cara Pembelian (Otomatis &amp; Cepat)</h2>
+        <p class="section-subtitle">
+          Sistem pengiriman file berjalan otomatis 24 jam setelah pembayaran
+          berhasil.
+        </p>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <span class="step-num">1</span>
+            <h3>Pilih Produk</h3>
+            <p>
+              Klik tombol <strong>Beli Produk</strong> pada katalog untuk menuju
+              halaman checkout.
+            </p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">2</span>
+            <h3>Bayar via QRIS / E-Wallet</h3>
+            <p>
+              Mendukung pembayaran instan lewat DANA, GoPay, OVO, ShopeePay, dan
+              m-Banking.
+            </p>
+          </div>
+          <div class="step-card">
+            <span class="step-num">3</span>
+            <h3>Akses &amp; Duplikat File</h3>
+            <p>
+              Link Google Drive langsung muncul. Cukup klik
+              <em>Make a Copy</em> atau <em>Download</em> untuk mulai memakai.
+            </p>
+          </div>
+        </div>
+
+        <h3 class="faq-heading">Pertanyaan yang Sering Diajukan (FAQ)</h3>
+        <div class="faq-list">
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span
+                >Apakah file template ini bisa dibuka dan diedit lewat HP?</span
+              >
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              Bisa. Seluruh template spreadsheet menggunakan format standar
+              Google Sheets / Excel sehingga dapat dibuka dan diisi langsung
+              lewat aplikasi Google Sheets gratis di Android maupun iOS.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span
+                >Apakah perlu berlangganan aplikasi berbayar untuk
+                memakainya?</span
+              >
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              Tidak perlu. Kamu cukup menggunakan akun Google gratis (Google
+              Drive / Google Sheets) untuk menyalin dan mengedit seluruh file
+              tanpa batasan waktu.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-question" aria-expanded="false">
+              <span
+                >Bagaimana jika rumus tidak sengaja terhapus saat saya
+                mengedit?</span
+              >
+              <span class="faq-icon">+</span>
+            </button>
+            <div class="faq-answer">
+              Kamu selalu bisa membuat salinan ulang (<em>Make a Copy</em>) dari
+              tautan master yang dikirimkan ke emailmu kapan saja tanpa biaya
+              tambahan.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. KONTAK WHATSAPP & INSTAGRAM -->
+      <section id="kontak">
+        <div class="contact-box">
+          <h2>Ada Pertanyaan atau Butuh Bantuan?</h2>
+          <p>
+            Jika ingin bertanya seputar isi template, cara penggunaan, atau
+            melihat update produk terbaru kami, silakan hubungi lewat WhatsApp
+            atau kunjungi Instagram kami.
+          </p>
+          <div class="social-buttons">
+            <a
+              href="https://wa.me/6289608079905?text=Halo%20aturaja%2C%20saya%20mau%20tanya%20seputar%20produk%20templatenya."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-wa"
+            >
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.473 1.331 4.986L2 22l5.188-1.361a9.927 9.927 0 0 0 4.843 1.258h.004c5.515 0 9.968-4.453 9.968-9.969A9.93 9.93 0 0 0 19.08 4.92 9.903 9.903 0 0 0 12.031 2zm5.82 14.274c-.246.693-1.43 1.324-1.977 1.406-.508.076-1.15.108-1.857-.117-.429-.136-.979-.318-1.684-.623-2.963-1.279-4.898-4.262-5.046-4.459-.148-.197-1.205-1.603-1.205-3.058 0-1.455.762-2.17 1.033-2.466.271-.296.591-.37.788-.37.197 0 .394.002.566.01.182.009.426-.069.666.508.246.591.837 2.043.911 2.191.074.148.123.32.025.517-.099.197-.148.32-.296.493-.148.172-.311.385-.444.517-.148.148-.302.308-.13.604.172.296.766 1.264 1.645 2.048 1.13 1.008 2.083 1.32 2.379 1.468.296.148.468.123.64-.074.172-.197.739-.862.936-1.158.197-.296.394-.246.665-.148.271.099 1.724.813 2.019.961.296.148.493.222.566.345.074.123.074.714-.172 1.407z"
+                />
+              </svg>
+              Chat via WhatsApp
+            </a>
+
+            <a
+              href="https://www.instagram.com/aturaja.kit?lqvp=emVhM3RocjFjZDI4&utm_source=qr"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn-ig"
+            >
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"
+                />
+              </svg>
+              Kunjungi Instagram
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Modal Lightbox Preview -->
+    <div class="modal" id="previewModal">
+      <div class="modal-content">
+        <button
+          type="button"
+          class="modal-close"
+          id="modalClose"
+          aria-label="Tutup"
+        >
+          &times;
+        </button>
+        <img id="modalImg" src="" alt="Perbesar Preview" />
+        <p id="modalCaption"></p>
+      </div>
+    </div>
+
+    <footer>
+      <div class="container">aturaja.kit &bull; Katalog Produk Digital</div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
